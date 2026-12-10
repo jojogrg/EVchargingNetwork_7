@@ -30,6 +30,6 @@ public final class Main {
     public static void ADD (){
         int num = 1;
         int num2 = 2;
-
+        System.out.println("test");
     }
 }
