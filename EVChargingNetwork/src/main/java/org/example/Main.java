@@ -26,4 +26,10 @@ public final class Main {
         System.out.println("US-22: Login with wrong password: "
                 + users.login(customer.getEmail(), "Incorrect"));
     }
+
+    public static void ADD (){
+        int num = 1;
+        int num2 = 2;
+
+    }
 }

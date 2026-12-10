@@ -2,7 +2,7 @@ package org.example;
 
 import java.util.ArrayList;
 import java.util.List;
-
+//PUSH MESSAGE
 public final class NetworkManager {
     private final List<ChargingSite> chargingSites = new ArrayList<>();
 
